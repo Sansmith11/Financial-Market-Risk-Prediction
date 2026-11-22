@@ -957,8 +957,8 @@ DASHBOARD_HTML = r"""<!DOCTYPE html>
       <div class="brand">
         <div class="logo">P</div>
         <div>
-          <div class="title">PulseVest Market Dashboard</div>
-          <div class="subtitle">Live price tracking and model-based risk analytics in one screen.</div>
+          <div class="title">Finance Market Dashboard</div>
+          <div class="subtitle">Live price tracking and model-based risk analytics.</div>
         </div>
       </div>
       <div class="live-pill"><span class="dot"></span><span id="liveMeta">Waiting for first quote…</span></div>
